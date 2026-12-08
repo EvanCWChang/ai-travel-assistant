@@ -1,6 +1,6 @@
 # Travel handbook · 完整旅遊手冊
 
-Use the three numbered sections below for complete itineraries. Adjust labels to the traveler's language. Use only the rows relevant to the trip.
+Use the three numbered sections below for complete itineraries. Adjust labels to the traveler's language. Use only the rows relevant to the trip. For travel within 24 hours or an airport-focused request, put the [airport card](airport-day.md) before section one. For other trips with flights, place the outbound and return cards in the overview or at the appropriate daily heading.
 
 ## 一、行程總覽、路線亮點與行前資訊
 
@@ -32,7 +32,7 @@ Give each day its own heading, such as “Day 2｜文化村與海岸巷弄”. N
 
 1. Count each leg once. Include time between a previous stop's end and the next timed activity; check whether the segment sum fits. Label unknown components instead of substituting zero. Distinguish on-site exploration from point-to-point walking when applying a walking cap.
 2. Compare an alternate mode for risky connections, missed last admission, mobility limits or the traveler's walking threshold. Show the reason to switch, approximate fare if sourced, and time impact. If no route is verifiable, make the leg conditional and say where to check.
-3. Give the route back to lodging each evening or onward to the station/terminal. On hotel-change days include checkout, luggage storage and collection. On departure day work back from the terminal or boarding deadline.
+3. Give the route back to lodging each evening or onward to the station/terminal. On hotel-change days include checkout, luggage storage and collection. On departure day, use the [airport card](airport-day.md) to work back from a target arrival time, show the verified airline deadlines separately and flag the time when optional stops must be dropped. Mark the airport journey and booked items as fixed, flexible stops as shortenable or skippable.
 4. End each day with linked sources and remaining checks. Use operators for timetables, official venues for hours and admission, and date-matched booking pages for prices. Record the check date or say when evidence was unavailable. Distinguish checked, traveler-reported, estimated and unknown.
 
 ## 三、整趟旅程總花費與換匯

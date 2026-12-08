@@ -10,6 +10,8 @@
 
 一個適用於自由行、跨城移動和既有行程健檢的 Agent Skill。可從目的地、交通與住宿連結、訂單截圖或初步需求開始。
 
+**第一次用？** 先開啟 [新手快速開始](./skills/ai-travel-assistant/references/beginner-quickstart.md)。有 AI 聊天工具就能複製範例指令；明天搭機時，也可以直接手填速查頁。
+
 ### 一、情境入口
 
 [安裝 Skill](#二安裝方式)後，可選一個情境開始。
@@ -21,6 +23,7 @@
 | **預算分析** | 「幫我把這份花費拆成每人、全團、已確定與估算，並列出目前還沒算進去的費用。」 |
 | **轉乘健檢** | 「上段列車 16:30 到站，下一班車 17:00 從另一個車站出發。請查步行、報到截止和錯過後的備案。」 |
 | **出發前準備** | 「幫我排好要先確認的訂位、最後入場、行李和無障礙事項。」 |
+| **明天要搭機** | 「這是我的去回程航班和出發地。請先做一頁搭機速查，列出何時出門、航廈、主備路線與切換時間，標出還要核對的事項。」 |
 
 以上情境都可直接用自然語言提出。
 
@@ -76,6 +79,9 @@ flowchart TD
 
 ### 六、範例模板
 
+- [搭機速查與行前清單](./skills/ai-travel-assistant/references/airport-day.md)
+- [去回程與四種突發情境範例](./skills/ai-travel-assistant/references/example-airport-day.md)
+
 - [旅遊需求與方案比對模板](./skills/ai-travel-assistant/references/templates.md)
 - [路線與全團預算主案例](./skills/ai-travel-assistant/references/example-budget.md)
 - [抵達日與跨站轉乘案例](./skills/ai-travel-assistant/references/example-workflows.md)
@@ -85,6 +91,8 @@ flowchart TD
 ## English
 
 One agent skill for independent trips, multi-city routes, and itinerary reviews. Start with a destination, a booking link, a screenshot, or your initial preferences.
+
+**First time here?** Start with the [beginner quickstart](./skills/ai-travel-assistant/references/beginner-quickstart.md). Use its copy-ready prompt in an AI chat or fill out the airport card by hand.
 
 ### 1. Use cases
 
@@ -97,6 +105,7 @@ One agent skill for independent trips, multi-city routes, and itinerary reviews.
 | **Budget analysis** | “Separate per-person and group expenses, confirmed and estimated costs, and items still missing.” |
 | **Transfer review** | “My train arrives at 16:30 and the next service departs from another station at 17:00. Check the transfer, boarding cutoff, and fallback.” |
 | **Departure preparation** | “Prioritize the bookings, last entries, baggage and accessibility details I should verify.” |
+| **Flying tomorrow** | “Make a one-page airport card first: when to leave, which terminal, how to get there, when to switch plans, and what still needs verification.” |
 
 Each prompt uses the same skill. Ask in plain language.
 
@@ -151,6 +160,9 @@ flowchart TD
 Web and image access depends on your agent. For the offline CLI and local model, see [Terms](./TERMS.md).
 
 ### 6. Example files
+
+- [Airport card and departure checklist](./skills/ai-travel-assistant/references/airport-day.md)
+- [Outbound, return, and disruption walkthrough](./skills/ai-travel-assistant/references/example-airport-day.md)
 
 - [Trip intake and comparison template](./skills/ai-travel-assistant/references/templates.md)
 - [Worked route and group budget](./skills/ai-travel-assistant/references/example-budget.md)

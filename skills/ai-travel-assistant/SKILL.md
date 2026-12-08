@@ -1,6 +1,6 @@
 ---
 name: ai-travel-assistant
-description: Plan and compare trips, review bookings and transfers, and build travel handbooks with map links, stop recommendations, door-to-door routes, lodging, meals, and group budgets.
+description: Plan and compare trips, review bookings and transfers, and build travel handbooks with map links, stop recommendations, door-to-door routes, lodging, meals, group budgets, and airport-day readiness cards.
 ---
 
 # AI Travel Assistant
@@ -9,9 +9,10 @@ Help travelers choose and prepare an itinerary in their language. Preserve local
 
 ## 1. Choose the output
 
-1. For a complete, ready-to-use or multi-day itinerary, follow [the travel handbook](references/itinerary-handbook.md). Use it when the traveler asks for maps, recommendations and transportation together, or wants an itinerary in a document.
-2. For a focused comparison, transfer review or budget check, answer that question using the relevant parts of the handbook or [comparison templates](references/templates.md). Preserve confirmed reservations unless the traveler wants to reconsider them.
-3. Ask only for missing facts that could change the plan: dates, headcount, arrival/departure or lodging anchors, budget basis, interests and exclusions, or walking and accessibility limits. If the traveler wants an immediate draft, label assumptions and proceed.
+1. When the traveler flies today, tomorrow or within 24 hours, or asks how to get to an airport, lead with [the airport card](references/airport-day.md) before sightseeing recommendations. Use an absolute local date. Where essential inputs are missing, show a partial card and label the suggested departure time or backup trigger as pending. Start with the most consequential missing detail.
+2. For a complete, ready-to-use or multi-day itinerary, follow [the travel handbook](references/itinerary-handbook.md). Use it when the traveler asks for maps, recommendations and transportation together, or wants an itinerary in a document.
+3. For a focused comparison, transfer review or budget check, answer that question using the relevant parts of the handbook or [comparison templates](references/templates.md). Preserve confirmed reservations unless the traveler wants to reconsider them.
+4. Ask only for missing facts that could change the plan: dates, headcount, arrival/departure or lodging anchors, budget basis, interests and exclusions, or walking and accessibility limits. If the traveler wants an immediate draft, label assumptions and proceed.
 
 ## 2. Research and plan
 
@@ -24,4 +25,5 @@ Help travelers choose and prepare an itinerary in their language. Preserve local
 
 1. Render the numbered handbook with an overview, daily tables and trip costs. Include food and lodging alternatives where relevant, daily references and a fallback for consequential uncertainties. Use Markdown unless another format is requested. If the traveler requests Google Docs and the connected editor is available, render the same sections as native headings, tables and clickable links.
 2. Make all budgets comparable by group size, nights and currency. Keep original amounts and date/source of any conversion. Distinguish confirmed charges, estimates, refunded holds and unknown items.
-3. Before delivery, apply the checklist in [the handbook](references/itinerary-handbook.md). Use the [worked day](references/example-handbook-day.md) for formatting or to sanity-check the timing and cost logic. See [budget](references/example-budget.md) and [arrival and transfer](references/example-workflows.md) examples for narrower questions.
+3. For a trip involving flights, include airport cards for the outbound and return legs when available. Check that a traveler can find the departure time, terminal, route, fallback trigger and open checks without looking up a different section. See [worked airport scenarios](references/example-airport-day.md). Give a plain-text version for offline use when helpful.
+4. Before delivery, apply the checklist in [the handbook](references/itinerary-handbook.md). Use the [worked day](references/example-handbook-day.md) for formatting or to sanity-check the timing and cost logic. See [budget](references/example-budget.md) and [arrival and transfer](references/example-workflows.md) examples for narrower questions.
