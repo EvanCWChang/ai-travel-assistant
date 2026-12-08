@@ -1,24 +1,31 @@
-# Travel intake and report templates
+# Intake and comparison templates · 需求與行程比對模板
 
-## Intake
+Copy the sections that change the decision. Leave unknowns explicit.
 
-Ask a concise batch and reuse facts already provided.
+## Traveler profile
 
-- Trip: destination, dates (or flexibility), arrival and departure times and time zones.
-- Group: number of travelers, walking and transfer tolerance, luggage, relevant access needs.
-- Budget: amount, currency, per person or group, per day or trip, whether lodging and long-distance transport are included.
-- Anchors: prepaid reservations, event time, check-in, deadline at airport or station.
-- Priorities: must-do stops, flexible stops, weather alternative.
+| Topic | Required or preference | Known details |
+|---|---|---|
+| Dates and time zones | Fixed or flexible | Arrival and departure local time |
+| Party and access | Requirement or preference | Group size, luggage, walking, lifts |
+| Budget | Group/per person and daily/trip cap | Currency, lodging/transport inclusion |
+| Anchors | Confirmed or tentative | Station, lodging check-in, timed tickets |
+| Priorities | Must-do and flexible | Neighborhoods, rest breaks and fallbacks |
 
-## Day plan
+## Itinerary comparison
 
-| Local date and time | Stop or transfer | Duration and buffer | Cost and unit | Evidence or next check |
+| Local date and time | Stop or leg | Duration/buffer | Group cost | Evidence or next check |
 |---|---|---|---|---|
-| 10:00–11:00 | Activity | 60 min | ¥800 per person | Check last entry on selected date |
+| Day 1 10:00–11:00 | Museum | 60 minutes, 15-minute arrival margin | 1,600 CU | Confirm last entry and step-free entrance |
 
-Then list the all-group scheduled subtotal with currency, omitted costs, and any refundable deposits separately. Record any exchange rate date and source. End with the highest-priority checks and a fallback for each consequential dependency.
-
-## Comparison
-
-| Option | Fixed anchors | Door-to-door time | Like-for-like group cost | Main trade-off | Needs verification |
+| Option | Total time | Group subtotal | Omitted costs | Main trade-off | Verdict |
 |---|---|---|---|---|---|
+| A | — | — | — | — | Feasible / conditional / needs revision |
+
+## Budget and departure
+
+1. **Budget position** — Confirmed subtotal, estimated range, remaining allowance and omissions.
+2. **Route choice** — Preferred option, main sacrifice and trigger for switching.
+3. **Questions first** — Ask the few questions that would change the route or pricing.
+4. **Travel checks** — Confirm door-to-door time, boarding, last entry, accessibility and baggage.
+5. **Pre-departure** — Record official sources, how recently checked and a fallback for fragile legs.

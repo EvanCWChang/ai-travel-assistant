@@ -1,18 +1,17 @@
-# 使用條款與範圍 · Terms of Use
+# Use and scope · 使用範圍
 
-## 用途
+## 繁體中文
 
-這個專案整理私人旅遊行程及決策所需資訊。模型可能生成錯誤或過時的資料。價格、班次、營業、入境要求及無障礙條件應在出發或預訂前向相關官方來源確認。Skill 僅準備方案；預訂、付款與取消由旅客處理。
+本專案提供可自行安裝的 Skill 和命令列程式，用於私人規劃旅行、比較選項及出發前查核。價格、班次、營業時間、入境條件和無障礙設施可能變動，應在出發或預訂前向相關業者與官方機關確認。
 
-## 資料和授權
+原版 Skill 可整理行程需求、確認固定訂單、估算費用、比較交通方案，並標出資料缺口與備案。訂位、付款、取消、對外聯絡及正式入境、醫療或保險決定由使用者處理。
 
-- 命令列的 `demo` 和 `check` 在本機運行。`generate` 將輸入送到本機 Ollama。shell 可能保存命令文字。
-- 安裝 Skill 時，所選 Agent 或 AI 平台依其設定處理提示詞與附件。分享前請移除證件號、訂位代碼、完整地址及其他敏感資訊。
-- 本倉庫範例使用虛構資料。外部網址和模型適用各自的條款。專案依 [MIT 授權](LICENSE) 提供。
-- 公開部署者應依服務對象、所在地區與實際資料流評估適用義務。
+請只使用有權存取或分享的資料，移除證件號、訂位代碼及其他不必要的個人資訊。CLI 的 `demo` 和 `check` 在本機執行；`generate` 將需求交給本機 Ollama。Skill 資料處理由宿主 Agent 的設定與條款決定。程式及文件依 [MIT](./LICENSE) 授權。
 
 ## English
 
-Use this repository for private travel planning and preparation. Verify current prices, schedules, venue access and travel requirements with the relevant operators and authorities. The traveler controls bookings, purchases and cancellations.
+This repository provides a self-installable skill and CLI for private trip preparation, comparison, and pre-departure checks. Verify schedules, prices, opening hours, accessibility, and entry requirements with the relevant operators and authorities.
 
-The offline CLI runs locally. Its optional generation command sends the prompt to local Ollama. If you install the skill, your agent platform processes prompts and attachments according to its own settings and terms. Remove booking codes and unnecessary personal information before sharing. Repository materials are provided under the [MIT License](LICENSE).
+The shipped workflow organizes constraints, reviews bookings, estimates costs, compares routes, and flags uncertain legs and fallbacks. The traveler controls reservations, payments, cancellations, outreach, and decisions requiring official or professional review.
+
+Use sources you are entitled to share and redact booking codes and unnecessary personal details. The CLI demo and checks run locally. The optional generation command sends the prompt to local Ollama, and the skill uses its host agent’s data handling. See the [MIT License](./LICENSE) for the code and documentation terms.

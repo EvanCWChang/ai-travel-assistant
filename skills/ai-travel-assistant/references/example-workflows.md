@@ -1,15 +1,19 @@
-# Worked examples
+# Worked workflows · 抵達日與跨站轉乘
 
-All places, timetables and prices below are fictional.
+The schedules, places, and prices below are fictional.
 
-## Two travelers on a daily budget
+## Arrival day · Keep the route near the station
 
-**Input.** Arrive at 13:00, two travelers, ¥12,000 for the group excluding lodging. Prefer fewer transfers. Museum admission is estimated at ¥1,800 per person; local transport at ¥700 per person; dinner at ¥2,500 per person.
+1. **Intake.** Two travelers arrive at 13:00, check in at 16:00 and have a group cap of 12,000 CU excluding lodging. They prefer fewer transfers.
+2. **Cost.** Museum 1,800 CU, transport 700 CU and dinner 2,500 CU per traveler. Group subtotal is 10,000 CU. Storage and other meals are unpriced.
+3. **Time evidence.** Last admission is unverified. Allow time to leave the station and drop luggage before scheduling the museum.
+4. **Location.** Keep the route in one district. Use a nearby indoor activity if last entry or luggage storage rules make the museum impractical.
+5. **Decision.** Pursue the station-side plan if the museum and baggage arrangements can be verified. Recalculate the 2,000 CU margin once remaining costs are known.
 
-**Output.** Plan a single station-side district after arrival. Put the museum in an afternoon slot only if its last admission accommodates the arrival and transfer. Give an indoor station-side activity as the fallback. Group subtotal is ¥10,000, with ¥2,000 against the stated cap before any other costs. Luggage storage and any other meals remain unpriced.
+## Inter-station transfer · Choose a later departure
 
-## Transfer feasibility
-
-**Input.** An intercity train is scheduled to arrive at 16:30. A separate bus leaves from another terminal at 17:00. Terminal transit is estimated at 25 minutes, and the bus requires arrival 10 minutes before departure.
-
-**Output.** Earliest estimated terminal arrival is 16:55; the bus cutoff is 16:50. The transfer is short by at least five minutes before delays. Preserve the intercity booking and compare a later bus or a closer terminal if those schedules can be verified. Ask whether the bus reservation can be changed before relying on the alternate route.
+1. **Intake.** A train arrives at 16:30 and a separately ticketed bus departs at 17:00 from another terminal.
+2. **Schedule.** Estimated transfer time is 25 minutes and boarding closes 10 minutes before departure.
+3. **Feasibility.** Estimated terminal arrival is 16:55. Boarding closes at 16:50, so the connection falls short by at least five minutes before delays.
+4. **Request.** Ask for the bus change conditions and exact terminals. Verify the later departure, accessible route and fare difference.
+5. **Decision.** Preserve the intercity train and look for a later verified bus or a closer departure point. Treat any replacement as conditional until confirmed.

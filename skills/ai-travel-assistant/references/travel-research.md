@@ -1,13 +1,17 @@
-# Travel research and checks
+# Trip-specific due diligence
 
-| Question | Preferred source | Record |
+| Question | Preferred evidence | What to record |
 |---|---|---|
-| Venue access | Venue or official ticket provider | Selected day, local hours, last admission, timed entry and closures |
-| Train, flight, ferry or bus | Operator timetable or booking | Exact station/terminal, travel date, time zone, transfers and last departure |
-| Accessibility | Venue or operator accessibility page | Step-free path, lifts, platform changes, luggage, and any reservation requirement |
-| Local restrictions and entry | Relevant government or border authority | Date checked, conditions affecting this trip and remaining unknowns |
-| Weather and disruptions | Official meteorological service, operator, venue | Timing, affected leg, change trigger and indoor or slower fallback |
+| Venue access | Venue or official ticket provider | Date-specific hours, last admission, timed slots and closures |
+| Train, flight, ferry or bus | Official timetable and reservation | Station, terminal, departure date, time zone and boarding cutoff |
+| Access and baggage | Operator or venue accessibility page | Step-free path, lifts, luggage rules and required assistance |
+| Local restrictions and entry | Relevant government or border authority | Conditions affecting this traveler, date checked and remaining unknowns |
+| Weather or disruption | Meteorological agency, operator or venue | Time window, affected leg and fallback trigger |
 
-Compare door-to-door rather than just in-vehicle time. Treat scheduled arrival as the start of a transfer estimate. Check walking, boarding deadlines, baggage and security separately, including changes of station or terminal. On overnight trips show both local dates.
+## Before the traveler commits
 
-Without source access, use the traveler's text as reported evidence. Mark unavailable facts as unknown and tell the traveler which official page or operator to check. If a fare is dynamic, include what was quoted and when. Avoid reproducing scraped datasets or storing booking identifiers.
+1. Compare door-to-door time, including platform changes, terminal moves, baggage, security and boarding cutoff. Use separate local dates for overnight legs.
+2. For dynamic fares, identify the exact date, equipment and fare inclusions when quoted. Keep estimates separate from confirmed charges.
+3. Without source access, use supplied text as reported evidence and tell the traveler which operator or authority to check.
+4. Check change and cancellation conditions for separate tickets. Set a fallback that keeps any fixed anchor feasible.
+5. Only preserve travel details needed for the decision. Remove booking identifiers and avoid redistributing third-party materials without permission.
