@@ -1,0 +1,22 @@
+{
+  "destination": "晨灣（虛構城市）",
+  "timeZone": "Asia/Taipei",
+  "currency": "TWD",
+  "budgetMinor": 60000,
+  "activities": [
+    {
+      "name": "潮汐故事館（虛構）",
+      "date": "2027-04-03",
+      "start": "10:00",
+      "end": "11:30",
+      "costMinor": 15000
+    },
+    {
+      "name": "河岸午餐（虛構）",
+      "date": "2027-04-03",
+      "start": "12:00",
+      "end": "13:00",
+      "costMinor": 28000
+    }
+  ]
+}

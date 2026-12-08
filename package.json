@@ -1,0 +1,9 @@
+{
+  "name": "ai-travel-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "demo": "node travel.mjs demo", "test": "node --test" }
+}
